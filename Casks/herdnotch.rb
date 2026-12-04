@@ -1,6 +1,6 @@
 cask "herdnotch" do
-  version "0.1.12"
-  sha256 "cb0207ecefa6ef1b1fc49f6687a1642a6d4236010335de27189746b94f225ef4"
+  version "0.1.13"
+  sha256 "bcb3ec2a043c9d48cb7b94a716a94525aa745ceb48038cf2d801bce1a9ac4fce"
 
   url "https://github.com/sharath-c-s/herdnotch/releases/download/v#{version}/HerdNotch-#{version}.zip"
   name "HerdNotch"
